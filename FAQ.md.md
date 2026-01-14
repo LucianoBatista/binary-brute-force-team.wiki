@@ -3,12 +3,12 @@
 ---
 
 ### **1. Quais formatos de arquivo posso enviar?**
-Aceitamos PDF, PNG, JPG e fotos tiradas no celular.
+Aceitamos PDF.
 
 ---
 
 ### **2. A plataforma lê questões escritas à mão?**
-Sim. Nosso OCR reconhece grande parte das escritas comuns.
+No momento, não.
 
 ---
 
