@@ -32,4 +32,3 @@ Nossa missão é auxiliar professores, escolas e criadores de conteúdo a produz
 - [Como Usar](HowToUse.md)  
 - [FAQ](FAQ.md)  
 - [Roadmap](Roadmap.md)  
-- [Como Contribuir](Contributing.md)  
