@@ -7,7 +7,7 @@ Nossa missão é auxiliar professores, escolas e criadores de conteúdo a produz
 ---
 
 ## ✨ Principais Funcionalidades
-- Upload de questões em **PDF ou imagem**
+- Upload de questões em **PDF**
 - Geração automática de imagens e vídeos
 - Arquitetura multi-agente
 - Interface simples com histórico de chats
